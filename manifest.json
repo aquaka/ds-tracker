@@ -1,6 +1,6 @@
 {
   "name": "Draw Steel Director Tracker",
-  "version": "1.0.1",
+  "version": "1.2.0",
   "manifest_version": 1,
   "description": "Rounds, Malice and monster Stamina for Draw Steel, linked to tokens with health bars that turn orange when winded.",
   "author": "Aquaka",
