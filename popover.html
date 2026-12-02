@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Director Tracker</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header>
+  <div class="load"><select id="preset" aria-label="Fight"></select><button id="load" class="btn p">Load</button></div>
+  <div class="sets">
+    <span>Heroes <button data-set="heroes" data-v="-1" aria-label="Fewer heroes">−</button><b id="heroes">4</b><button data-set="heroes" data-v="1" aria-label="More heroes">+</button></span>
+    <span>Avg Victories <button data-set="victories" data-v="-1" aria-label="Fewer Victories">−</button><b id="vic">0</b><button data-set="victories" data-v="1" aria-label="More Victories">+</button></span>
+  </div>
+</header>
+<main id="fight"></main>
+<script type="module" src="panel.js"></script>
+</body></html>
