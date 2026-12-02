@@ -1,16 +1,16 @@
 {
   "name": "Draw Steel Director Tracker",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "manifest_version": 1,
   "description": "Rounds, Malice and monster Stamina for Draw Steel, linked to tokens with health bars that turn orange when winded.",
   "author": "Aquaka",
-  "icon": "icon.svg",
+  "icon": "https://aquaka.github.io/ds-tracker/icon.svg",
   "action": {
     "title": "Director Tracker",
-    "icon": "icon.svg",
-    "popover": "popover.html",
+    "icon": "https://aquaka.github.io/ds-tracker/icon.svg",
+    "popover": "https://aquaka.github.io/ds-tracker/popover.html",
     "width": 420,
     "height": 720
   },
-  "background_url": "background.html"
+  "background_url": "https://aquaka.github.io/ds-tracker/background.html"
 }
