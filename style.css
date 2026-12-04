@@ -94,3 +94,5 @@ summary{cursor:pointer;color:var(--mute)}
   .ctl input{width:60px;padding:4px 6px}
 }
 @media (max-width:699px){.row{grid-template-columns:minmax(0,1fr)}}
+.warnbox{border:1px solid var(--amber);border-radius:8px;padding:6px 8px}
+.chipx{display:inline-flex;gap:2px}
